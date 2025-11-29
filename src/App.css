@@ -9,9 +9,12 @@
 
 .main-content {
   display: grid;
-  grid-template-columns: 0.1fr 1fr;
+  grid-template-columns: 280px 1fr;
+  gap: 18px;
  
 }
+
+
 
 @media (prefers-reduced-motion: no-preference) {
   .App-logo {
